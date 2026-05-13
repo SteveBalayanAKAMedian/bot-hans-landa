@@ -1,0 +1,12 @@
+services:
+  bot:
+    build: .
+    container_name: bot-hans-landa
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - bot-data:/var/lib/bot-hans-landa
+
+volumes:
+  bot-data:

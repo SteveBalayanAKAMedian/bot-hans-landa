@@ -1,0 +1,47 @@
+# Compiled binaries
+/bot
+/bot-hans-landa
+*.exe
+*.test
+
+# Go test / coverage / profiling artefacts
+coverage.out
+coverage.html
+*.prof
+*.pprof
+
+# Go workspace (single-module repo; ignore stray local workspace files)
+go.work
+go.work.sum
+
+# Environment files — secrets live here, never commit
+.env
+.env.local
+.env.*.local
+
+# Local SQLite databases (prod data lives in the Docker volume, not in the working tree)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Editor / IDE state
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Claude Code / agent local state — per-machine, not project state
+.claude/
+
+# Vendored deps (we don't vendor; safety net if anyone runs `go mod vendor`)
+/vendor/
