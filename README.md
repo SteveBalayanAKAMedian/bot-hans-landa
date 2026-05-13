@@ -178,4 +178,4 @@ gofmt -l .   # should print nothing
 
 ## License
 
-No license declared. All rights reserved by default until a `LICENSE` file is added.
+[MIT](LICENSE).
